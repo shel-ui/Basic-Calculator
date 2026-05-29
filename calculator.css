@@ -1,0 +1,67 @@
+h1 {
+    color: white;
+}
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: black;
+}
+
+#display {
+    height: 100px;
+    width: 100%;
+    padding: 20px;
+    font-weight: bold;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 2rem;
+    border: none;
+    color: white;
+}
+#calcu {
+    max-width: 500px;
+    overflow: hidden;
+    border-radius: 25px;
+}
+button {
+    background-color: #FB9B50;
+    border-radius: 50px;
+    border: none;
+    height: 100px;
+    width: 100px;
+    color: white;
+    font-weight: bold;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 27px;
+}
+
+button:hover {
+    background-color: rgb(139, 104, 64);
+}
+
+button:active {
+    background-color: grey;
+}
+
+#btns {
+    width: 445px;
+    background-color: #5B84C4;
+    display: grid;
+    grid-template-columns: repeat(4, 0fr);
+    gap: 10px;
+    padding: 35px;
+}
+
+.text {
+    color: black;
+    padding: 25px;
+}
+.text:hover {
+    color: white;
+    background-color: midnightblue;
+}
+.txtcolor {
+    color: white;  
+}
